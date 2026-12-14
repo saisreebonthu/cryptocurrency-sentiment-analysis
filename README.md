@@ -1,1 +1,1 @@
-# cryptocurrency-sentiment-analysis
+# sentiment-analysis-on-cryptocurrency
